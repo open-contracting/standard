@@ -1,5 +1,8 @@
 name: Lint
-on: [push, pull_request]
+on:
+  push:
+    branches: ['[0-9].[0-9]', '[0-9].[0-9]-dev']
+  pull_request:
 jobs:
   lint:
     uses: open-contracting/.github/.github/workflows/lint.yml@main
