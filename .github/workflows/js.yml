@@ -1,5 +1,8 @@
 name: Lint JavaScript
-on: [push, pull_request]
+on:
+  push:
+    branches: ['[0-9].[0-9]', '[0-9].[0-9]-dev']
+  pull_request:
 jobs:
   js:
     uses: open-contracting/.github/.github/workflows/js.yml@main
