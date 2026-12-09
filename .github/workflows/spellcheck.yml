@@ -1,5 +1,8 @@
 name: Spell-check
-on: [push, pull_request]
+on:
+  push:
+    branches: ['[0-9].[0-9]', '[0-9].[0-9]-dev']
+  pull_request:
 jobs:
   spellcheck:
     uses: open-contracting/.github/.github/workflows/spellcheck.yml@main
