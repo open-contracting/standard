@@ -3,18 +3,18 @@ ci:
   skip: [pip-compile]
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.10
+    rev: f12be1ebaa5351c1fc76472de98db2c3446c8253  # frozen: v0.16.10
     hooks:
       - id: ruff-check
       - id: ruff-format
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.12.23
+    rev: a1785f8e81fe9936d828bef574e6db07e8c8c374  # frozen: 0.12.23
     hooks:
       - id: pip-compile
         name: pip-compile common-requirements.in
         args: [common-requirements.in, -o, common-requirements.txt]
         files: ^common-requirements\.(in|txt)$
   - repo: https://github.com/biomejs/pre-commit
-    rev: v2.5.15
+    rev: 5090c1e080cc8cec15feee68a9355c0f660d3712  # frozen: v2.5.15
     hooks:
       - id: biome-check
